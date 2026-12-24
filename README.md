@@ -42,7 +42,3 @@ analisis-perencanaan-sistem/
     └── gambar/
         └── sequence-diagram.png
 ```
-
-## Catatan
-
-Repositori ini untuk dokumentasi belajar dan portofolio. Mohon tidak disalin untuk dikumpulkan sebagai tugas.
